@@ -32,35 +32,46 @@
     
 #### 2.2 Adicionar arquivos/diretórios
 	
-        git add . ()	(p/ adicionar arquivos/diretórios)
+##### P/ adicionar arquivos/diretórios:
+        git add . ()
 
-        git add nome_do_arquivo.txt (p/ adicionar um arquivo em específico)
+##### P/ adicionar um arquivo em específico:
+        git add nome_do_arquivo.txt 
 
-        git add nome_do_diretorio (p/ adicionar um diretório em específico)
+##### P/ adicionar um diretório em específico:
+        git add nome_do_diretorio
 
 #### 2.3 Repositório Local
 
-        git init (cria um novo repositório)
+##### P/ criar um novo repositório:
+        git init
 
-        git status (verifica o estado dos arquivos/diretórios)
+##### P/ verificar o estado dos arquivos/diretórios:
+        git status
 
 #### 2.4 Repositório Remoto
 
-        git remote (p/ exibir os repositórios remotos)
+##### p/ exibir os repositórios remotos:
+        git remote
 
 #### 2.5 Enviar arquivos/diretórios para o repositório remoto
 
-        git push -u origin master (primero push)
+##### Primeiro push:
+        git push -u origin master
 
-        git push (demais push)
+##### P/ os Demais:
+        git push
 
 #### 2.6 Comitar arquivo/diretório
 
-        git commit nome_do_arquivo.txt (p/ comitar um arquivo)
+##### P/ comitar um arquivo:
+        git commit nome_do_arquivo.txt 
 
-        git commit nome_do_arquivo1.txt nome_do_arquivo2.txt (p/ comitar vários arquivos)
+##### P/ comitar vários arquivos:
+        git commit nome_do_arquivo1.txt nome_do_arquivo2.txt 
 
-        git commit nome_do_arquivo.txt -m "minha mensagem de commit" (p/ comitar informando mensagem)
+##### P/ comitar informando uma mensagem
+        git commit nome_do_arquivo.txt -m "minha mensagem de commit"
 
 ### 3. Branches
 
