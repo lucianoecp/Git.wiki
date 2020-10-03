@@ -41,3 +41,16 @@
     git commit nome_do_arquivo1.txt nome_do_arquivo2.txt (p/ comitar vários arquivos)
 
     git commit nome_do_arquivo.txt -m "minha mensagem de commit" (p/ comitar informando mensagem)
+### 3. Branches
+
+#### 3.1 Criando um novo branch
+
+	git branch branch-1
+	
+#### 3.2 Trocando para um branch antigo
+
+	git checkout branch-1
+
+#### 3.3 Voltar para o branch principal
+
+	git checkout branch-1
