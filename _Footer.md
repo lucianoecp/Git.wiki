@@ -26,18 +26,18 @@
 
 #### 2.4 Repositório Remoto
 
-    git remote ####(p/ exibir os repositórios remotos)
+    git remote (p/ exibir os repositórios remotos)
 
 ##### 2.5 Enviar arquivos/diretórios para o repositório remoto
 
-    git push -u origin master ####(primero push)
+    git push -u origin master (primero push)
 
-    git push ####(demais push)
+    git push (demais push)
 
 ##### 2.6 Comitar arquivo/diretório
 
-    git commit nome_do_arquivo.txt ####(p/ comitar um arquivo)
+    git commit nome_do_arquivo.txt (p/ comitar um arquivo)
 
-    git commit nome_do_arquivo1.txt nome_do_arquivo2.txt ####(p/ comitar vários arquivos)
+    git commit nome_do_arquivo1.txt nome_do_arquivo2.txt (p/ comitar vários arquivos)
 
-    git commit nome_do_arquivo.txt -m "minha mensagem de commit" ####(p/ comitar informando mensagem)
+    git commit nome_do_arquivo.txt -m "minha mensagem de commit" (p/ comitar informando mensagem)
