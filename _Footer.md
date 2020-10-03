@@ -4,11 +4,11 @@
 
 ##### 2.1.1 Geral:
 
-    #####git help
+    git help
     
 ##### 2.1.2 Específico:
 
-    #####git help <comando_git>
+    git help <comando_git>
     
 #### 2.2 Adicionar arquivos/diretórios
 	
