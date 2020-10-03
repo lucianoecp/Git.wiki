@@ -75,9 +75,11 @@
 
 #### 2.7 Remover arquivo/diretório
 
-	git rm meu_arquivo.txt ## p/ remover arquivo
+##### p/ remover arquivo
+	git rm meu_arquivo.txt
 
-	git rm -r diretorio ## p/ remover diretório
+##### p/ remover diretório 
+	git rm -r diretorio 
 
 #### 2.8 Exibir histórico
 	
