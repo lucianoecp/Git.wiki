@@ -73,17 +73,6 @@
 ##### P/ comitar informando uma mensagem
         git commit nome_do_arquivo.txt -m "minha mensagem de commit"
 
-
-### 3. Branches
-
-#### 3.1 Criando um novo branch
-
-        git branch branch-1
-	
-#### 3.2 Trocando para um branch antigo
-
-        git checkout branch-1
-
 #### 2.7 Remover arquivo/diretório
 
 	git rm meu_arquivo.txt ## p/ remover arquivo
@@ -101,6 +90,16 @@
 #### 2.10 Clonar um repositório remoto já existente
 
 	git clone https://github.com/lucianoecp/Poo20201.git
+
+### 3. Branches
+
+#### 3.1 Criando um novo branch
+
+        git branch branch-1
+	
+#### 3.2 Trocando para um branch antigo
+
+        git checkout branch-1
 
 #### 3.3 Voltar para o branch principal
 
