@@ -46,12 +46,12 @@
 
 #### 3.1 Criando um novo branch
 
-	git branch branch-1
+    git branch branch-1
 	
 #### 3.2 Trocando para um branch antigo
 
-	git checkout branch-1
+    git checkout branch-1
 
 #### 3.3 Voltar para o branch principal
 
-	git checkout branch-1
+    git checkout branch-1
