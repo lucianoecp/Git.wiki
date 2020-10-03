@@ -4,22 +4,22 @@
 
 ##### 2.1.1 Geral:
 
-      git help
+    git help
     
 ##### 2.1.2 Específico:
 
-      git help <comando_git>
+    git help <comando_git>
     
 #### 2.2 Adicionar arquivos/diretórios
 	
-      git add . ()	(p/ adicionar arquivos/diretórios)
+    git add . ()	(p/ adicionar arquivos/diretórios)
 
-      git add nome_do_arquivo.txt (p/ adicionar um arquivo em específico)
+    git add nome_do_arquivo.txt (p/ adicionar um arquivo em específico)
 
-      git add nome_do_diretorio (p/ adicionar um diretório em específico)
+    git add nome_do_diretorio (p/ adicionar um diretório em específico)
 
 #### 2.3 Repositório Local
 
-	  git init (cria um novo repositório)
+    git init (cria um novo repositório)
 
-      git status (verifica o estado dos arquivos/diretórios)
+    git status (verifica o estado dos arquivos/diretórios)
